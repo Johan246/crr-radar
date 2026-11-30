@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T11:24:27+00:00",
+ "generated_at": "2026-11-30T12:51:10+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,34 @@
   }
  ],
  "items": [
+  {
+   "id": 3127,
+   "url": "https://blogs.pwc.de/de/regulatory/article/258120/ecb-and-eba-sharpen-the-roadmap-for-the-future-of-reporting/",
+   "title": "Regulatory Blog: ECB and EBA sharpen the roadmap for the future of reporting",
+   "source_key": "pwc-reg",
+   "source_name": "PwC Regulatory Blog",
+   "source_org": "PwC",
+   "author_type": "consumer",
+   "published_at": "2026-11-30T11:46:49+00:00",
+   "first_seen_at": "2026-11-30T12:50:58+00:00",
+   "summary": "ECB and EBA workshops in October–November 2026 outlined the Integrated Reporting Framework (IReF) architecture and regulatory data modelling roadmap. Key deliverables include the Logical Data Model (LDM) for harmonised statistical reporting (AnaCredit, BSI, MIR, SHS-S), staged granular requirements from April 2031 onwards, and alignment potential with FINREP solo. EBA Reporting Framework 4.4 implementation deadlines have been postponed, and the Extended Technical Layer aims to harmonise national reporting requirements.",
+   "why_it_matters": "Credit risk practitioners need to plan data architecture and reporting system transformations now, as IReF's granular loan reporting (starting April 2031) will reshape how credit exposures, loan-level data, and supervisory/statistical reporting integrate, with implications for IRB and standardised approach reporting under CRR.",
+   "doc_status": "commentary",
+   "topics": [
+    "reporting-disclosure",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to escalate this to our data governance and IRB infrastructure teams immediately—IReF's granular loan-level reporting mandate starting April 2031 will fundamentally reshape our data sourcing and validation pipelines for PD/LGD model calibration and supervisory reporting, and we must begin architecture planning now to ensure our data quality, linking, and historical reconstruction capabilities align with the new Logical Data Model."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to flag this internally now—IReF's April 2031 granular loan reporting mandate will force a fundamental rebuild of our data architecture and reporting infrastructure, with direct consequences for how we capture and report corporate credit exposures under CRR, and we should already be scoping the data model and system changes required."
+    }
+   }
+  },
   {
    "id": 3110,
    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/o-sii-buffer-rates-for-ring-fenced-banks-and-large-building-societies",
