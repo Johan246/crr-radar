@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T12:51:10+00:00",
+ "generated_at": "2026-12-01T20:19:43+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,92 @@
   }
  ],
  "items": [
+  {
+   "id": 3132,
+   "url": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261201~9eff67dfe3.en.html",
+   "title": "Claudia Buch: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+   "source_key": "ecb-ssm",
+   "source_name": "ECB Banking Supervision (SSM)",
+   "source_org": "ECB/SSM",
+   "author_type": "regulatory",
+   "published_at": "2026-12-01T13:30:00+00:00",
+   "first_seen_at": "2026-12-01T20:18:24+00:00",
+   "summary": "ECB published 2026 SREP results showing banking sector broadly resilient with CET1 ratio at 16%, well above 11.3% requirements. Capital requirements for 2027 remain largely unchanged, with a new P2R methodology linking requirements more closely to risks and addressing overlaps with Pillar 1; for two-thirds of banks, Pillar 1 requirements remained stable or fell. Supervisory priorities for 2027-29 include strengthening financial resilience to geopolitical and macro-financial shocks through prudent lending standards and capital planning, and enhancing operational resilience and risk management including cyber resilience and third-party risk oversight.",
+   "why_it_matters": "Credit risk practitioners must understand revised P2R methodology, stable/declining Pillar 1 requirements for most banks, supervisory focus on underwriting standards and credit risk management, and heightened monitoring of non-bank intermediaries and AI-related lending exposures.",
+   "doc_status": "final_rule",
+   "topics": [
+    "irb-approach",
+    "standardised-approach",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "I need to monitor the new P2R methodology and its technical specifications for how it links Pillar 2 capital to our model outputs, but the high-level SREP results themselves don't directly change our PD/LGD calibration or validation approaches—the supervisory priorities around lending standards and risk management are already embedded in our framework."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to closely monitor the ECB's new P2R methodology and its impact on our 2027 capital requirements, understand which of our corporates drive Pillar 2 requirements, and ensure our underwriting standards and credit risk governance align with ECB supervisory priorities for geopolitical resilience and third-party risk oversight."
+    }
+   }
+  },
+  {
+   "id": 3139,
+   "url": "https://www.risk.net/regulation/7965277/senior-french-bank-regulator-calls-for-output-floor-reforms",
+   "title": "Senior French bank regulator calls for output floor reforms",
+   "source_key": "risknet",
+   "source_name": "Risk.net",
+   "source_org": "Risk.net",
+   "author_type": "consumer",
+   "published_at": "2026-12-01T10:12:50+00:00",
+   "first_seen_at": "2026-12-01T20:19:06+00:00",
+   "summary": "A senior ACPR official has called for reforms to the EU output floor, arguing that existing measures including trim and credit risk model repairs have already addressed RWA variability concerns. The statement suggests the output floor mechanism may require recalibration given these prior interventions.",
+   "why_it_matters": "French regulatory advocacy on output floor calibration may influence CRR3 implementation and capital requirements mechanics for IRB institutions across the EU.",
+   "doc_status": "commentary",
+   "topics": [
+    "output-floor",
+    "irb-approach"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "Output floor recalibration directly affects our IRB RWA density outcomes and capital binding constraints; ACPR advocacy on CRR3 implementation may reshape the regulatory floor we model against, making this essential tracking for capital planning and model conservatism calibration."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I'm monitoring this closely because output floor reforms directly impact our IRB capital requirements and CRR3 implementation timeline—if ACPR advocacy moves the needle on recalibration, our corporate exposure RWA treatment could shift materially, requiring model reassessment and potentially our own consultation response strategy."
+    }
+   }
+  },
+  {
+   "id": 3147,
+   "url": "https://www.isda.org/2026/11/30/trading-book-capital-basel-3-implementation-and-latest-industry-trends-panayiotis-dionysopoulos-remarks/",
+   "title": "Trading Book Capital: Basel 3 Implementation and Latest Industry Trends: Panayiotis Dionysopoulos Remarks",
+   "source_key": "isda",
+   "source_name": "ISDA",
+   "source_org": "ISDA",
+   "author_type": "consumer",
+   "published_at": "2026-11-30T13:56:40+00:00",
+   "first_seen_at": "2026-12-01T20:19:34+00:00",
+   "summary": "ISDA remarks on Basel 3.1 implementation timelines: UK begins January 2027 (except IMA for market risk), EU implements FRTB from January 2027 with temporary multiplier adjustments, and US finalization expected by year-end 2026. ISDA advocates for risk-sensitive frameworks, improved internal model treatment, effective cross-product netting under SA-CCR, and appropriate recognition of securities financing transactions to support derivatives margin requirements.",
+   "why_it_matters": "Credit risk practitioners need to understand final Basel 3.1 implementation dates and the regulatory push toward risk-sensitive internal models, SA-CCR netting refinements, and repo/SFT recognition that will shape capital calculations and model governance strategies in 2027 and beyond.",
+   "doc_status": "commentary",
+   "topics": [
+    "crr3-implementation",
+    "standardised-approach",
+    "irb-approach"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "This is trading book and counterparty credit risk regulation with minimal PD/LGD model implications for my corporate IRB portfolio—the focus on FRTB, SA-CCR netting, and SFT margining sits outside the credit risk model development and downturn calibration work that drives my day-to-day validation and supervisory review cycles."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "I need to monitor Basel 3.1 trading book capital timelines as they affect group-wide capital planning, but this ISDA intervention on FRTB, SA-CCR derivatives treatment, and repo netting is primarily a trading/market risk function concern; it has marginal impact on my corporate credit risk capital framework unless we hold significant equity derivatives or structured hedges in trading book against lending book exposures."
+    }
+   }
+  },
   {
    "id": 3127,
    "url": "https://blogs.pwc.de/de/regulatory/article/258120/ecb-and-eba-sharpen-the-roadmap-for-the-future-of-reporting/",
