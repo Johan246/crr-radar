@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:19:43+00:00",
+ "generated_at": "2026-12-03T01:29:32+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,90 @@
   }
  ],
  "items": [
+  {
+   "id": 3149,
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+   "source_key": "ecb",
+   "source_name": "European Central Bank",
+   "source_org": "ECB",
+   "author_type": "regulatory",
+   "published_at": "2026-12-02T17:30:00+00:00",
+   "first_seen_at": "2026-12-03T01:28:44+00:00",
+   "summary": "ECB Vice-President Boris Vujčić outlines the ECB's macroprudential policy framework and experience since 2014, emphasizing the importance of building and maintaining adequate capital buffers to contain systemic risk. The speech discusses the ECB's capital-based macroprudential measures, its \"top-up\" powers over national authorities, and lessons learned about gradual buffer increases and their limited impact on credit supply when banks are well-capitalized. It stresses that macroprudential policy must address both cyclical risks (credit growth, leverage) and structural vulnerabilities (interconnectedness, concentration) to ensure banking sector resilience.",
+   "why_it_matters": "Credit risk practitioners need to understand the ECB's approach to macroprudential buffers and capital requirements, which directly affects regulatory capital expectations and the supervisory dialogue on systemic risk mitigation in the banking union.",
+   "doc_status": "commentary",
+   "topics": [
+    "output-floor",
+    "large-exposures",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "While the ECB's macroprudential framework is strategically important to banking, this speech does not directly impact my PD/LGD model development, calibration, downturn assumptions, or data requirements—it addresses capital buffer policy and systemic risk governance rather than credit risk quantification."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to track ECB macroprudential policy direction and buffer expectations closely, as these directly shape capital treatment and supervisory guidance for our corporate loan portfolio under the banking union framework."
+    }
+   }
+  },
+  {
+   "id": 3162,
+   "url": "https://www.isda.org/2026/12/02/mufg-bank-adopts-isdas-digital-regulatory-reporting-solution/",
+   "title": "MUFG Bank Adopts ISDA’s Digital Regulatory Reporting Solution",
+   "source_key": "isda",
+   "source_name": "ISDA",
+   "source_org": "ISDA",
+   "author_type": "consumer",
+   "published_at": "2026-12-02T10:05:18+00:00",
+   "first_seen_at": "2026-12-03T01:29:23+00:00",
+   "summary": "MUFG Bank has adopted ISDA's Digital Regulatory Reporting (DRR) solution, becoming the first Japanese bank to do so. The DRR uses the Common Domain Model (CDM) to convert regulatory reporting rules into machine-executable code, improving accuracy and consistency of regulatory data submission. The solution has been applied to nine reporting regimes globally, with ISDA committed to supporting 14 reporting rule sets across nine jurisdictions.",
+   "why_it_matters": "Credit risk practitioners need to understand evolving regulatory reporting infrastructure and standardization efforts that may affect how their institutions report credit risk data to supervisors going forward.",
+   "doc_status": "commentary",
+   "topics": [
+    "reporting-disclosure"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "While regulatory reporting infrastructure is important operationally, this announcement about ISDA's DRR adoption has no direct bearing on PD/LGD model development, calibration, validation, downturn estimation, or data quality in ways that affect IRB model mechanics or supervisory model reviews."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "While ISDA's Digital Regulatory Reporting standardization efforts are conceptually relevant to long-term reporting infrastructure, this article about MUFG's adoption has minimal bearing on my day-to-day responsibilities for Nordic corporate credit exposures and capital treatment—I need to monitor EBA and Nordic FSA supervisory expectations, CRR3 implementation, and specific consultation deadlines affecting our institution's regulatory reporting obligations, not technology adoption by Japanese peers."
+    }
+   }
+  },
+  {
+   "id": 3160,
+   "url": "https://www.risk.net/risk-quantum/7964749/us-basel-g-sib-surcharge-gap-widens-to-biggest-on-record",
+   "title": "US-Basel G-Sib surcharge gap widens to biggest on record",
+   "source_key": "risknet",
+   "source_name": "Risk.net",
+   "source_org": "Risk.net",
+   "author_type": "consumer",
+   "published_at": "2026-12-02T01:10:00+00:00",
+   "first_seen_at": "2026-12-03T01:29:03+00:00",
+   "summary": "US banks face divergence between domestic G-SIB surcharges and Basel capital requirements, with the gap widening to record levels. Recent Federal Reserve reforms may help narrow this differential between US and international regulatory standards.",
+   "why_it_matters": "Credit risk practitioners at US G-SIBs need to understand how domestic surcharge changes affect capital requirements and may differ from Basel III Endgame implementation timing.",
+   "doc_status": "commentary",
+   "topics": [
+    "output-floor",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "While US G-SIB surcharge mechanics matter for capital planning, the divergence between domestic and Basel standards has minimal impact on my PD/LGD model development, calibration, or validation workflows—this is a capital structuring issue, not a credit risk modelling one."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "I work in Nordic corporate credit risk, not US domestic regulation, so the US G-SIB surcharge regime and Federal Reserve reforms have no direct bearing on my bank's capital treatment of Scandinavian corporate exposures or CRR3 implementation roadmap."
+    }
+   }
+  },
   {
    "id": 3132,
    "url": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261201~9eff67dfe3.en.html",
