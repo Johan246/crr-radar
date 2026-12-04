@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:29:32+00:00",
+ "generated_at": "2026-12-04T03:50:20+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,33 @@
   }
  ],
  "items": [
+  {
+   "id": 3167,
+   "url": "https://www.risk.net/markets/7965292/tensions-rise-over-fx-forwards-pricing",
+   "title": "Tensions rise over FX forwards pricing",
+   "source_key": "risknet",
+   "source_name": "Risk.net",
+   "source_org": "Risk.net",
+   "author_type": "consumer",
+   "published_at": "2026-12-03T04:30:00+00:00",
+   "first_seen_at": "2026-12-04T03:49:54+00:00",
+   "summary": "FX forwards pricing is affected by SA-CCR (Standardised Approach to Counterparty Credit Risk) capital costs and post-trade allocation practices that burden dealer balance sheets. These regulatory capital requirements influence market pricing dynamics for FX derivatives.",
+   "why_it_matters": "SA-CCR capital treatment of FX forwards directly impacts the capital costs that dealers factor into pricing, changing how counterparty credit risk regulation translates to client costs.",
+   "doc_status": "commentary",
+   "topics": [
+    "counterparty-credit-risk"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "While SA-CCR capital mechanics are important for the broader bank, this item is fundamentally about FX derivatives pricing dynamics and dealer balance sheet economics—it has no direct bearing on PD/LGD model development, calibration, validation, downturn estimation, or supervisory model review practices for corporate credit risk."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "While SA-CCR capital treatment of derivatives is technically within my purview, this item focuses on dealer pricing dynamics and market-side implications rather than how SA-CCR impacts our own corporate loan portfolio capital treatment or supervisory expectations for our Nordic exposures."
+    }
+   }
+  },
   {
    "id": 3149,
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
