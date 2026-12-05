@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:50:20+00:00",
+ "generated_at": "2026-12-05T11:27:26+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,33 @@
   }
  ],
  "items": [
+  {
+   "id": 3169,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-2027-calendar-key-eba-statistical-products",
+   "title": "The EBA publishes its 2027 calendar for key EBA statistical products",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-04T14:25:05+00:00",
+   "first_seen_at": "2026-12-05T11:26:27+00:00",
+   "summary": "The EBA published its 2027 calendar for key statistical products, including supervisory disclosures under CRD and IFD, an Investment Firms Dashboard, and a new publication on risks and vulnerabilities covering the full banking population. The calendar aims to streamline data dissemination and provide stakeholders with predictable access to financial data throughout 2027.",
+   "why_it_matters": "Credit risk practitioners need to plan for publication dates of EBA supervisory disclosures and risk dashboards that inform capital adequacy assessments and regulatory compliance monitoring.",
+   "doc_status": "final_rule",
+   "topics": [
+    "reporting-disclosure"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "An EBA publication calendar for 2027 has no direct bearing on PD/LGD model development, calibration, validation, or downturn estimation—it concerns administrative scheduling of supervisory reporting outputs that others will consume."
+    },
+    "regulatory": {
+     "relevance": "medium",
+     "verdict": "I should monitor the 2027 EBA statistical publication calendar to ensure our regulatory reporting timelines and capital planning cycles align with EBA disclosure dates, particularly for supervisory disclosures under CRD that may impact how we benchmark our corporate exposures and capital models."
+    }
+   }
+  },
   {
    "id": 3167,
    "url": "https://www.risk.net/markets/7965292/tensions-rise-over-fx-forwards-pricing",
