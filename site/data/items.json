@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:53:36+00:00",
+ "generated_at": "2026-12-09T15:52:31+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,35 @@
   }
  ],
  "items": [
+  {
+   "id": 3197,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-current-regulatory-framework-effective-managing-residual-credit-losses",
+   "title": "The EBA finds current regulatory framework effective in managing residual credit losses",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-09T09:20:21+00:00",
+   "first_seen_at": "2026-12-09T15:51:59+00:00",
+   "summary": "The EBA published a report concluding that the current regulatory framework (CSDR and technical standards) effectively manages residual credit exposures in Central Securities Depositories, with no significant losses reported by competent authorities. The EBA recommends developing a common taxonomy and reporting framework for residual credit exposures and requiring banking CSDs to assess potential losses under severe stress scenarios as part of recovery and resolution planning.",
+   "why_it_matters": "Credit risk practitioners need to understand evolving supervisory expectations on residual credit loss monitoring in CSDs and the emerging reporting and stress-testing requirements that may flow from this EBA assessment.",
+   "doc_status": "final_rule",
+   "topics": [
+    "counterparty-credit-risk",
+    "reporting-disclosure",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "While the EBA's focus on residual credit losses and stress scenarios touches the periphery of model governance, this report is primarily concerned with CSD operational resilience and settlement risk—domains orthogonal to our corporate PD/LGD model development. The recommended taxonomy and reporting framework for CSDs does not directly affect our IRB calibration, validation, or downturn estimation methodologies, nor does it impose new data requirements on our counterparty credit risk modelling."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "While the EBA's focus on CSD residual credit risk and emerging stress-testing mandates merit attention, this report does not materially impact the capital treatment or supervisory framework governing our Nordic corporate loan exposures or CRR3 implementation priorities."
+    }
+   }
+  },
   {
    "id": 3169,
    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-2027-calendar-key-eba-statistical-products",
