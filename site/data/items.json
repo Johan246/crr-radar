@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:52:31+00:00",
+ "generated_at": "2026-12-10T17:37:56+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,118 @@
   }
  ],
  "items": [
+  {
+   "id": 3207,
+   "url": "https://www.bankingsupervision.europa.eu//press/interviews/date/2026/html/ssm.in261209~4b3031feee.en.html",
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "source_key": "ecb-ssm",
+   "source_name": "ECB Banking Supervision (SSM)",
+   "source_org": "ECB/SSM",
+   "author_type": "regulatory",
+   "published_at": "2026-12-10T07:00:00+00:00",
+   "first_seen_at": "2026-12-10T17:37:00+00:00",
+   "summary": "ECB Banking Supervision Vice-Chair Frank Elderson discusses key credit and operational risks in the European banking sector. He highlights monitoring of credit portfolios vulnerable to rising financing costs, commercial real estate, and highly leveraged borrowers, alongside operational, ICT, and AI-related risks. Banks are expected to maintain robust governance, credible scenario analyses, and sufficient capital and liquidity; almost half of banks have made insufficient progress on DORA implementation, particularly regarding third-party provider reliance.",
+   "why_it_matters": "Credit risk practitioners need to understand SSM supervisory priorities on credit risk monitoring (financing costs, CRE, leverage) and the integration of operational/AI risks into capital adequacy expectations and SREP assessments.",
+   "doc_status": "commentary",
+   "topics": [
+    "other"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "Supervisory posture is noted but this interview lacks concrete model impact—no new methodologies, calibration triggers, downturn assumptions, or data requirements are specified; however, the emphasis on credit portfolio vulnerability under rising rates and CRE stress could warrant scenario assumption review in our PD/LGD frameworks during the next SREP cycle."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to track Elderson's framing of SSM credit risk supervisory priorities—rising financing costs and leverage monitoring directly impact our corporate loan book capital adequacy, and his emphasis on robust governance and DORA implementation signals SREP expectations that will shape our 2024 capital requirements and operational risk framework."
+    }
+   }
+  },
+  {
+   "id": 3209,
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "source_key": "ecb",
+   "source_name": "European Central Bank",
+   "source_org": "ECB",
+   "author_type": "regulatory",
+   "published_at": "2026-12-10T07:00:00+00:00",
+   "first_seen_at": "2026-12-10T17:37:15+00:00",
+   "summary": "ECB supervisory priorities include credit risk (portfolios exposed to rising financing costs, commercial real estate, leveraged borrowers), operational/IT risks, AI risks, and concentration risks from reliance on few non-European cloud/AI providers. The ECB expects banks to maintain robust governance, credible scenario analyses, and sufficient capital and liquidity; nearly half of banks have made insufficient DORA progress. Banks have submitted action plans addressing cybersecurity and AI-related IT risks in response to ECB supervisory concerns.",
+   "why_it_matters": "Credit risk practitioners need to understand current ECB supervisory expectations on credit portfolio resilience, capital adequacy, operational risk governance, and third-party outsourcing risks that now feature prominently in SREP assessments.",
+   "doc_status": "commentary",
+   "topics": [
+    "other"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to closely monitor how ECB's emphasis on CRE, leveraged borrower, and financing cost sensitivities translates into SREP requirements for my PD/LGD models, especially regarding downturn scenarios, sector concentration validation, and conservative calibration margins—particularly for portfolios I cannot stress adequately in-sample."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to ensure our corporate credit portfolio stress testing adequately reflects ECB expectations on rising financing costs and CRE exposure, and our SREP dialogue must address DORA implementation progress, cloud provider concentration, and AI governance."
+    }
+   }
+  },
+  {
+   "id": 3208,
+   "url": "https://www.bankingsupervision.europa.eu//press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html",
+   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "source_key": "ecb-ssm",
+   "source_name": "ECB Banking Supervision (SSM)",
+   "source_org": "ECB/SSM",
+   "author_type": "regulatory",
+   "published_at": "2026-12-09T17:30:00+00:00",
+   "first_seen_at": "2026-12-10T17:37:07+00:00",
+   "summary": "ECB supervisory board member Frank Elderson discusses AI-related credit risks to banks, including elevated leverage in AI supply chain financing (up 1-1.5 percentage points since early 2025), off-balance-sheet commitments exceeding USD 4 trillion among major tech firms, and indirect exposures through non-bank linkages. While data centre lending represents only 1.2% of corporate credit exposures sector-wide, it may be material for individual banks; circular financing arrangements and interconnected ownership structures in AI sectors amplify spillover risks.",
+   "why_it_matters": "Credit risk practitioners must assess indirect exposures to AI-financed sectors through non-bank intermediaries and market volatility channels, and monitor concentration risk in emerging AI lending portfolios that may exceed sector-wide averages for their institution.",
+   "doc_status": "commentary",
+   "topics": [
+    "standardised-approach",
+    "irb-approach",
+    "other"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to integrate AI supply chain leverage trends and concentration risk monitoring into our corporate PD calibration framework, assess whether our portfolio concentration exceeds the sector 1.2% baseline for data centre lending, and stress our LGD assumptions for circular financing structures and interconnected tech ownership where our exposure may be material."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to assess our Nordic corporate credit book's exposure to AI supply chain financing, data centre lending, and indirect linkages to tech sector off-balance-sheet commitments, particularly given ECB supervisory attention to leverage trends and concentration risk in these emerging segments."
+    }
+   }
+  },
+  {
+   "id": 3210,
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "source_key": "ecb",
+   "source_name": "European Central Bank",
+   "source_org": "ECB",
+   "author_type": "regulatory",
+   "published_at": "2026-12-09T17:30:00+00:00",
+   "first_seen_at": "2026-12-10T17:37:22+00:00",
+   "summary": "ECB supervisory speech addresses emerging credit risks from AI investment financing, noting AI developers have increased leverage by 1–1.5pp more than comparable firms and accumulated over USD 4 trillion in off-balance-sheet commitments. Banks face credit risk exposure through AI supply chain financing, data centre lending, and indirect spillovers from non-bank financial institutions, requiring close monitoring and sound risk management.",
+   "why_it_matters": "Credit risk practitioners must assess emerging exposures to AI developers and infrastructure financing as a new credit concentration risk and monitor indirect spillovers through non-bank linkages under supervisory expectations.",
+   "doc_status": "commentary",
+   "topics": [
+    "standardised-approach",
+    "irb-approach",
+    "large-exposures"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to assess whether our corporate PD models adequately capture AI developer and infrastructure concentration risk—particularly the leverage and off-balance-sheet commitment metrics flagged by Elderson—and ensure our portfolio monitoring flags indirect NBFI spillover exposures that could affect downturn calibration and margin of conservatism."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to integrate AI developer leverage and off-balance-sheet commitments into our corporate credit risk assessment framework, particularly for data centre and infrastructure lending, and ensure our concentration limits and indirect NBFI spillover monitoring align with ECB supervisory expectations on this emerging risk category."
+    }
+   }
+  },
   {
    "id": 3197,
    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-current-regulatory-framework-effective-managing-residual-credit-losses",
