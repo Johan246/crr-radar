@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:37:56+00:00",
+ "generated_at": "2026-12-11T18:57:34+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,62 @@
   }
  ],
  "items": [
+  {
+   "id": 3218,
+   "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
+   "title": "PS23/26 – Funded reinsurance",
+   "source_key": "boe-archive",
+   "source_name": "Bank of England / PRA",
+   "source_org": "BoE/PRA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-11T11:26:53+00:00",
+   "first_seen_at": "2026-12-11T18:57:05+00:00",
+   "summary": "The PRA has finalised PS23/26 establishing new capital requirements for funded reinsurance exposures in UK life insurers, using a counterparty default adjustment (CDA) approach based on financial fundamental spread. The policy allows up to four upward notches for credit quality assessment, with an additional notch for 'funds withheld' arrangements where cedants hold legal title to collateral. The rules take effect 1 July 2027 and exempt arrangements transferred to reinsurers before 30 September 2026.",
+   "why_it_matters": "Credit risk practitioners must understand the new CDA-based capital framework for reinsurance counterparty exposures and how collateral arrangements affect credit quality notching under UK prudential rules from July 2027.",
+   "doc_status": "final_rule",
+   "topics": [
+    "counterparty-credit-risk",
+    "credit-risk-mitigation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "This is a UK life insurer capital rule on funded reinsurance counterparty credit risk—not applicable to my corporate PD/LGD modelling work in the banking IRB context."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "I need to focus on corporate credit risk capital treatment under CRR3 and Nordic supervisory expectations; this UK life insurer reinsurance capital rule has no bearing on my Nordic corporate loan book or our regulatory obligations."
+    }
+   }
+  },
+  {
+   "id": 3222,
+   "url": "https://www.risk.net/regulation/7965419/us-wraps-up-basel-iii-with-85-billion-of-stocking-fillers",
+   "title": "US wraps up Basel III with $8.5bn of stocking fillers",
+   "source_key": "risknet",
+   "source_name": "Risk.net",
+   "source_org": "Risk.net",
+   "author_type": "consumer",
+   "published_at": "2026-12-10T21:00:52+00:00",
+   "first_seen_at": "2026-12-11T18:57:12+00:00",
+   "summary": "The US Federal Reserve finalized amendments to the Fundamental Review of Trading Book (FRTB) and Counterparty Valuation Adjustment (CVA) rules as part of Basel III implementation, delivering approximately $8.5 billion in cumulative capital relief for large dealers. These final tweaks to trading book and CVA risk capital requirements represent the completion of major Basel III implementation in the United States.",
+   "why_it_matters": "If your bank participates in trading or has significant CVA exposures, these finalized rules lower capital requirements and may free capital for other uses, affecting your overall capital planning and regulatory ratios.",
+   "doc_status": "final_rule",
+   "topics": [
+    "counterparty-credit-risk",
+    "output-floor"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "I focus on corporate PD/LGD models under the IRB approach; this FRTB/CVA capital relief is a trading book and counterparty credit derivative issue orthogonal to my core modelling mandate."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "I have no interest in this—as a Nordic corporate lender, my bank's trading book and CVA exposures are immaterial to my role, and US-only Basel III finalization does not affect CRR3 implementation timelines or our Nordic regulator expectations on corporate credit risk treatment."
+    }
+   }
+  },
   {
    "id": 3207,
    "url": "https://www.bankingsupervision.europa.eu//press/interviews/date/2026/html/ssm.in261209~4b3031feee.en.html",
