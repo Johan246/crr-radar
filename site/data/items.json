@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:57:27+00:00",
+ "generated_at": "2026-12-14T18:23:12+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,118 @@
   }
  ],
  "items": [
+  {
+   "id": 3225,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+   "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-14T09:00:00+00:00",
+   "first_seen_at": "2026-12-14T18:22:14+00:00",
+   "summary": "The EBA published a statement clarifying that credit ratings excluding implicit government support (a new rating category introduced by CRRAs) may use existing ECAI mappings to determine credit quality steps. Since 1 January 2025, the CRR prohibits use of ratings that incorporate implicit government support for exposures to institutions. The ECB has extended the transitional period for continued use of old ratings until 1 January 2027.",
+   "why_it_matters": "Institutions can apply existing rating mappings to new government-support-excluded ratings, simplifying their implementation; practitioners must prepare for the ECB's transitional deadline (1 January 2027) when old ratings must be fully replaced.",
+   "doc_status": "final_rule",
+   "topics": [
+    "standardised-approach",
+    "reporting-disclosure"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to integrate this into my standardised approach (SA) framework immediately and monitor implications for my IRB models once the transition deadline approaches—the exclusion of implicit government support fundamentally affects PD calibration for bank exposures, and I must ensure our internal ratings don't inadvertently embed similar support assumptions when benchmarking against external ratings."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to immediately incorporate EBA's rating mapping guidance into our ECAI assessment framework and ensure compliance teams understand that government-support-excluded ratings can use existing CQS mappings, while confirming our institution exposures roadmap aligns with the 1 January 2027 ECB deadline for full transition."
+    }
+   }
+  },
+  {
+   "id": 3226,
+   "url": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261214~429efa766a.en.html",
+   "title": "ECB extends temporary arrangement allowing banks to use ratings that assume government support",
+   "source_key": "ecb-ssm",
+   "source_name": "ECB Banking Supervision (SSM)",
+   "source_org": "ECB/SSM",
+   "author_type": "regulatory",
+   "published_at": "2026-12-14T09:00:00+00:00",
+   "first_seen_at": "2026-12-14T18:22:22+00:00",
+   "summary": "The ECB has extended until 31 December 2027 a transitional arrangement permitting banks to use external credit ratings incorporating implicit government support assumptions when determining capital requirements for exposures to institutions, with amendments to ECB regulations for both significant and less significant institutions. The extension provides additional time for banks to implement system changes and for ECAIs to transition to standalone credit assessment methodologies, ahead of the permanent prohibition framework under CRR Article 138(g).",
+   "why_it_matters": "Banks using standardised approach for institutional exposures now have extended time to migrate from government-supported ratings to standalone assessments, requiring updates to rating mapping and risk weighting systems by end-2027.",
+   "doc_status": "final_rule",
+   "topics": [
+    "standardised-approach",
+    "reporting-disclosure",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "This extends a transitional arrangement I need to monitor for standardised approach impact, but as an IRB shop for corporates, the direct modelling and validation implications for my PD/LGD frameworks are limited—this affects our institutional exposures under SA, not our core IRB model infrastructure."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to ensure our standardised approach methodology for institutional exposures is updated to track this 2027 deadline, and I should flag this to our rating systems team to plan for the transition from government-supported to standalone ratings well ahead of year-end 2027."
+    }
+   }
+  },
+  {
+   "id": 3234,
+   "url": "https://www.risk.net/risk-quantum/7965348/mizuho%E2%80%99s-ccr-and-cva-rwas-surge-nearly-%C2%A51trn",
+   "title": "Mizuho’s CCR and CVA RWAs surge nearly ¥1trn",
+   "source_key": "risknet",
+   "source_name": "Risk.net",
+   "source_org": "Risk.net",
+   "author_type": "consumer",
+   "published_at": "2026-12-14T01:10:00+00:00",
+   "first_seen_at": "2026-12-14T18:22:45+00:00",
+   "summary": "Mizuho Bank reports a surge of nearly ¥1 trillion in counterparty credit risk (CCR) and credit valuation adjustment (CVA) risk-weighted assets in its latest regulatory report. CCR and CVA risks now account for almost half of the bank's total RWA increase, signaling elevated derivative and counterparty exposure. This may reflect changes in derivative portfolios, market volatility impacts, or regulatory reporting methodology adjustments under CRR standards.",
+   "why_it_matters": "This signals that CVA and CCR charges—key components of CRR capital requirements—have become a material driver of bank capital needs and may prompt review of hedging, netting, and collateral strategies for large derivative exposures.",
+   "doc_status": "commentary",
+   "topics": [
+    "counterparty-credit-risk"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "This is a market news item about Mizuho's RWA movements, which has no direct bearing on my bank's PD/LGD model framework, calibration, validation, downturn assumptions, or supervisory model reviews—it's a reporting outcome at a peer institution."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "While CVA and CCR mechanics are relevant to my work, this is a Mizuho Bank-specific disclosure with no direct bearing on our Nordic corporate loan book, CRR3 implementation timeline, EBA guidance, or supervisory expectations affecting our institution."
+    }
+   }
+  },
+  {
+   "id": 3227,
+   "url": "https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr261214~429efa766a.en.html",
+   "title": "ECB extends temporary arrangement allowing banks to use ratings that assume government support",
+   "source_key": "ecb-ssm-archive",
+   "source_name": "ECB Banking Supervision (SSM)",
+   "source_org": "ECB/SSM",
+   "author_type": "regulatory",
+   "published_at": "2026-12-14T00:00:00+00:00",
+   "first_seen_at": "2026-12-14T18:22:31+00:00",
+   "summary": "The ECB has extended until 31 December 2027 a transitional arrangement under Article 495e of the CRR permitting banks to use external credit ratings incorporating implicit government support assumptions when calculating capital requirements for exposures to institutions. This extension allows orderly transition to the permanent framework prohibiting such assessments, as ECAIs revise their methodologies and banks implement system changes. The European Banking Authority has clarified that existing ECAI mappings under the standardised approach can be used for credit assessments that exclude implicit government support.",
+   "why_it_matters": "Banks using the standardised approach now have until end-2027 to transition systems and processes away from government support assumptions in ECAI ratings for institution exposures, with EBA clarification on interim mappings.",
+   "doc_status": "final_rule",
+   "topics": [
+    "standardised-approach",
+    "reporting-disclosure"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "This transitional extension affects our capital framework interpretation but has limited direct impact on our IRB models—we independently estimate PD and don't rely on ECAI ratings for capital calculations. However, the underlying policy shift away from implicit government support assumptions is relevant to our LGD downturn calibration methodology and stress testing logic, particularly for exposures to financial institutions where such assumptions historically masked recovery prospects."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to ensure our standardised approach systems for institution exposures are configured to exit reliance on implicit government support ratings by end-2027, and I should confirm with our ECAI mapping team that we're leveraging the EBA's clarification on interim mappings to avoid unnecessary disruption before the final framework takes effect."
+    }
+   }
+  },
   {
    "id": 3218,
    "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
