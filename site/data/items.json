@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:23:12+00:00",
+ "generated_at": "2026-12-15T22:32:48+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,89 @@
   }
  ],
  "items": [
+  {
+   "id": 3236,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-amendments-rts-expanding-scope-methodology-estimating-p2r-and-cbr-mrel-setting",
+   "title": "The EBA consults on amendments to RTS expanding the scope of the methodology for estimating P2R and CBR in MREL setting",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-15T10:07:10+00:00",
+   "first_seen_at": "2026-12-15T22:32:04+00:00",
+   "summary": "The EBA launched a public consultation on amendments to RTS extending the methodology for estimating Pillar 2 requirement (P2R) and combined buffer requirement (CBR) for MREL setting. The amendments expand scope to non-resolution entities and situations where MREL perimeters differ from prudential consolidation, and include the countercyclical capital buffer in M-MDA application. The consultation closes 15 March 2027.",
+   "why_it_matters": "Banks must track these technical standard revisions as they will affect how P2R, CBR, and MREL are calculated for entities outside traditional resolution frameworks and under non-aligned perimeters.",
+   "doc_status": "consultation",
+   "topics": [
+    "large-exposures",
+    "reporting-disclosure"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "This is a capital and resolution framework consultation that affects MREL, P2R, and CBR calculations, but it has no direct bearing on PD/LGD model development, calibration, validation, downturn estimation, or data requirements under the IRB approach—my core modelling mandate."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to monitor this EBA consultation closely as MREL methodology changes will directly impact how we calculate minimum requirements and buffers for non-resolution entities in our Nordic corporate group structure, especially where our internal perimeters differ from prudential consolidation; the March 2027 deadline requires response preparation now."
+    }
+   }
+  },
+  {
+   "id": 3242,
+   "url": "https://blogs.pwc.de/de/regulatory/article/258449/anpassung-der-uebergangsregelung-fuer-externe-bonitaetsbeurteilungen-im-interbankengeschaeft/",
+   "title": "Regulatory Blog: Anpassung der Übergangsregelung für Externe Bonitätsbeurteilungen im Interbankengeschäft",
+   "source_key": "pwc-reg",
+   "source_name": "PwC Regulatory Blog",
+   "source_org": "PwC",
+   "author_type": "consumer",
+   "published_at": "2026-12-15T09:34:23+00:00",
+   "first_seen_at": "2026-12-15T22:32:40+00:00",
+   "summary": "CRR3 amended the rules for external credit ratings in the standardised approach for credit risk, prohibiting ratings based on implicit government support assumptions for exposures to institutions. ECB (Regulation 2026/33 and Guideline 2026/34) and BaFin (Circular 18/2026) have extended the transition deadline from 1 January 2027 to 31 December 2027 for significant institutions and Less Significant Institutions (LSIs), while non-CRR credit institutions may use the full deadline until 31 December 2029. The EBA has clarified the methodology for deriving credit quality steps from ratings without implicit support assumptions.",
+   "why_it_matters": "LSIs and significant institutions must accelerate their transition to CRR3-compliant ratings by end-2027 (not 2029) to avoid unrated treatment; non-CRR credit institutions have more time and should assess current rating dependencies now.",
+   "doc_status": "final_rule",
+   "topics": [
+    "standardised-approach",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "This standardised approach rule change for interbank exposures has no bearing on our IRB PD/LGD model development or calibration, as we operate under the IRB approach and do not rate our counterparties under the standardised approach."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to immediately audit our interbank exposure rating dependencies and confirm our institution classification to establish whether we face the 31 December 2027 or 31 December 2029 deadline for transitioning away from implicit government support assumptions in CRR3."
+    }
+   }
+  },
+  {
+   "id": 3241,
+   "url": "https://www.risk.net/risk-quantum/7965294/could-a-systemic-bank-slip-under-basel%E2%80%99s-radar",
+   "title": "Could a systemic bank slip under Basel’s radar?",
+   "source_key": "risknet",
+   "source_name": "Risk.net",
+   "source_org": "Risk.net",
+   "author_type": "consumer",
+   "published_at": "2026-12-15T01:10:00+00:00",
+   "first_seen_at": "2026-12-15T22:32:18+00:00",
+   "summary": "The article discusses limitations in the Global Systemically Important Bank (G-SIB) identification framework, specifically how size-based screening thresholds may fail to capture systemic institutions. It examines alternative assessment methodologies and reporting threshold calibration issues that could allow systemically important banks to escape regulatory classification.",
+   "why_it_matters": "Changes to G-SIB identification methodology directly affect capital requirements, leverage ratios, and regulatory expectations for affected banks, as well as supervisory risk weighting under Basel/CRR frameworks.",
+   "doc_status": "commentary",
+   "topics": [
+    "other"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "While G-SIB designation affects regulatory capital frameworks, this article's focus on identification methodology gaps and supervisory classification has no direct bearing on my PD/LGD model development, calibration, data quality, or validation work."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to monitor this closely—any tightening or loosening of G-SIB identification thresholds could reshape capital treatment for our Nordic peers and their corporate loan book risk weights, plus it signals where the FSAs and ECB will focus supervisory intensity on systemic players."
+    }
+   }
+  },
   {
    "id": 3225,
    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
