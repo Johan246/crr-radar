@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:32:48+00:00",
+ "generated_at": "2026-12-16T13:55:18+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,93 @@
   }
  ],
  "items": [
+  {
+   "id": 3244,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
+   "title": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-16T09:25:51+00:00",
+   "first_seen_at": "2026-12-16T13:54:27+00:00",
+   "summary": "The EBA published proposals to enhance cooperation between microprudential, macroprudential, and resolution authorities across EU Member States. The proposals include extending supervisory college mapping to include macroprudential authorities, establishing consolidated calendars of key milestones, enhancing joint planning and coordination in activities, and improving information sharing on requirements and measures. These initiatives complement the EBA's broader simplification and efficiency agenda, including its June 2026 report on streamlining capital buffer and own funds requirements stacking.</summary>\n<parameter name=\"why_it_matters\">Enhanced coordination across supervisory, macroprudential, and resolution authorities will streamline capital and resolution requirement communications and reduce duplication, directly affecting how institutions manage multiple overlapping regulatory obligations and reporting cycles.",
+   "why_it_matters": "",
+   "doc_status": "commentary",
+   "topics": [
+    "reporting-disclosure",
+    "output-floor",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "I see this as primarily a supervisory coordination initiative with no direct impact on PD/LGD model development, calibration validation or data specifications—the simplification of capital buffer stacking is a capital requirement consolidation matter, not a credit risk modelling concern."
+    },
+    "regulatory": {
+     "relevance": "medium",
+     "verdict": "I need to monitor this initiative for potential streamlining of supervisory college engagement and capital buffer coordination, particularly the June 2026 report on requirements stacking, though the near-term operational impact on our Nordic corporate exposures remains unclear."
+    }
+   }
+  },
+  {
+   "id": 3245,
+   "url": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261216~71e8e7ca40.en.html",
+   "title": "ECB publishes supervisory banking statistics on significant institutions for the third quarter of 2026",
+   "source_key": "ecb-ssm",
+   "source_name": "ECB Banking Supervision (SSM)",
+   "source_org": "ECB/SSM",
+   "author_type": "regulatory",
+   "published_at": "2026-12-16T09:00:00+00:00",
+   "first_seen_at": "2026-12-16T13:54:34+00:00",
+   "summary": "ECB publishes Q3 2026 supervisory banking statistics for significant institutions, showing CET1 ratio at 15.74% (down from 16.01% previous quarter), NPL ratio at 2.17% (unchanged), and LCR at 153.52%. The ECB also releases for the first time aggregated statistics on institutional protection schemes (IPSs) as defined in the CRR, covering bank membership and total assets on a quarterly basis from Q1 2026 onwards.",
+   "why_it_matters": "Credit risk practitioners need these official SSM statistics on capital adequacy, asset quality trends (NPLs, Stage 2 loans), and new IPS transparency data to benchmark their own portfolios and understand supervisory expectations under CRR.",
+   "doc_status": "final_rule",
+   "topics": [
+    "reporting-disclosure",
+    "npl-provisioning",
+    "other"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "I monitor aggregate supervisory statistics for context on market credit conditions and NPL trends, but Q3 2026 SSM data alone has limited direct impact on my PD/LGD model development or validation unless granular counterparty-level outcomes drive our calibration cycle."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "While the ECB's supervisory statistics are useful for general market benchmarking, this is backward-looking Q3 2026 data that doesn't present new capital treatment rules, CRR3 implementation guidance, or regulatory mandates that would affect our corporate loan book classification or reporting obligations."
+    }
+   }
+  },
+  {
+   "id": 3246,
+   "url": "https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr261216~71e8e7ca40.en.html",
+   "title": "ECB publishes supervisory banking statistics on significant institutions for the third quarter of 2026",
+   "source_key": "ecb-ssm-archive",
+   "source_name": "ECB Banking Supervision (SSM)",
+   "source_org": "ECB/SSM",
+   "author_type": "regulatory",
+   "published_at": "2026-12-16T00:00:00+00:00",
+   "first_seen_at": "2026-12-16T13:54:42+00:00",
+   "summary": "ECB publishes Q3 2026 supervisory statistics for significant institutions showing CET1 ratio at 15.74% (down from 16.01%), NPL ratio at 2.17% (stable), and LCR at 153.52%. First-time publication of statistics on institutional protection schemes (IPSs), which are CRR-defined structural arrangements protecting affiliated banks' liquidity and solvency.</summary>\n<parameter name=\"why_it_matters\">Credit risk practitioners need current capital adequacy, asset quality, and NPL trend data to benchmark stress scenarios and provision models, and new IPS transparency improves visibility into systemic credit risk structures under CRR Article 113.",
+   "why_it_matters": "",
+   "doc_status": "final_rule",
+   "topics": [
+    "reporting-disclosure",
+    "npl-provisioning",
+    "large-exposures"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "I monitor CET1 and NPL trends at the system level for downturn scenario calibration and stress testing benchmarks, but this aggregate ECB publication has limited direct impact on my PD/LGD model development unless we're recalibrating through-the-cycle assumptions or historical default rates; the new IPS transparency is a data point for understanding interconnectedness risk but does not materially affect IRB model parameters unless our portfolio has significant exposure to IPS-protected institutions, which would warrant separate scrutiny."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "I monitor aggregate supervisory statistics and capital trends for context, but isolated Q3 2026 aggregate metrics on CET1 and NPL ratios have limited direct bearing on my day-to-day capital treatment decisions for corporate exposures—I track our own portfolio-level credit quality and CRR3 implementation deadlines, not industry aggregates."
+    }
+   }
+  },
   {
    "id": 3236,
    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-amendments-rts-expanding-scope-methodology-estimating-p2r-and-cbr-mrel-setting",
