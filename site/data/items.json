@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:55:18+00:00",
+ "generated_at": "2026-12-17T09:10:44+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -482,6 +482,35 @@
     "regulatory": {
      "relevance": "low",
      "verdict": "I monitor aggregate supervisory statistics and capital trends for context, but isolated Q3 2026 aggregate metrics on CET1 and NPL ratios have limited direct bearing on my day-to-day capital treatment decisions for corporate exposures—I track our own portfolio-level credit quality and CRR3 implementation deadlines, not industry aggregates."
+    }
+   }
+  },
+  {
+   "id": 3253,
+   "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/low-impact-amendments-finalisation-december-2026",
+   "title": "LIAF03/26 – Low Impact Amendments Finalisation December 2026",
+   "source_key": "boe-archive",
+   "source_name": "Bank of England / PRA",
+   "source_org": "BoE/PRA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-15T15:28:27+00:00",
+   "first_seen_at": "2026-12-17T09:10:17+00:00",
+   "summary": "The PRA finalised low-impact amendments to its liquidity rulebook, including clarification of non-UK covered bond treatment as Level 2A HQLA under the LCR (CRR), consequential amendments following OPRR and Basel 3.1 implementation, and removal of Lloyd's syndicates from internal model output reporting under Solvency II. Changes to liquidity rules and supervisory statement SS24/15 take effect 31 December 2026.",
+   "why_it_matters": "Credit risk practitioners must update their HQLA equivalence assessment processes for third-country covered bonds and align their liquidity rule interpretation with PRA's clarified expectations on covered bond supervisory equivalence and derivative netting.",
+   "doc_status": "final_rule",
+   "topics": [
+    "credit-risk-mitigation",
+    "reporting-disclosure",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "I would note that while this updates liquidity classification rules for covered bonds under LCR, it does not directly affect PD/LGD model development, calibration, validation, downturn estimation, or IRB data infrastructure; the HQLA treatment sits downstream of credit risk quantification and falls squarely within treasury and regulatory reporting rather than model governance."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "I note this is a PRA rulebook amendment with no direct bearing on Nordic corporate credit risk, capital treatment of our corporate loan book, or CRR3 implementation—the core drivers of my regulatory agenda."
     }
    }
   },
