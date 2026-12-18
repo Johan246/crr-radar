@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:10:44+00:00",
+ "generated_at": "2026-12-18T09:05:16+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,92 @@
   }
  ],
  "items": [
+  {
+   "id": 3277,
+   "url": "https://blogs.pwc.de/de/regulatory/article/258499/final-eu-securitisation-text-published/",
+   "title": "Regulatory Blog: Final EU securitisation text published",
+   "source_key": "pwc-reg",
+   "source_name": "PwC Regulatory Blog",
+   "source_org": "PwC",
+   "author_type": "consumer",
+   "published_at": "2026-12-17T11:20:47+00:00",
+   "first_seen_at": "2026-12-18T09:05:08+00:00",
+   "summary": "The EU securitisation reform compromise text, published 16 December 2026, amends the Capital Requirements Regulation (CRR) and Securitisation Regulation (SECR). Key changes include a new \"resilient securitisation positions\" category with lower risk weight floors, risk weight floors that now scale to pool risk instead of fixed rates, and recalibrated p factors benefiting senior positions differently by holder role and STS status. The regulations are expected to enter into force in mid-2027.",
+   "why_it_matters": "Credit risk practitioners must model revised risk weight floors (now 5–15% depending on resilience and pool risk) and p factors to assess capital relief and deal structuring under the new securitisation framework.",
+   "doc_status": "final_rule",
+   "topics": [
+    "securitisation",
+    "output-floor"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "While securitisation regulatory changes matter for trading books and capital optimization, they don't affect my PD/LGD model development, calibration, downturn estimation, or IRB data requirements for corporate exposures—this is primarily a capital treatment and deal structuring consideration outside core model governance."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to immediately incorporate the revised CRR securitisation amendments into our capital modelling framework, particularly the new resilient securitisation category and scaled risk weight floors, as this directly impacts how we calculate capital requirements for any corporate securitisations in our portfolio and will affect deal structuring incentives when mid-2027 implementation occurs."
+    }
+   }
+  },
+  {
+   "id": 3276,
+   "url": "https://www.isda.org/2026/12/17/switching-gears-on-us-basel-iii/",
+   "title": "Switching Gears on US Basel III",
+   "source_key": "isda",
+   "source_name": "ISDA",
+   "source_org": "ISDA",
+   "author_type": "consumer",
+   "published_at": "2026-12-17T09:49:39+00:00",
+   "first_seen_at": "2026-12-18T09:05:00+00:00",
+   "summary": "The US finalized Basel III capital rules on December 10, 2026, introducing modest overall decreases in capital requirements and restoring the viability of internal models for market risk calculation. The framework improves CVA risk capital charges by differentiating regulated and non-regulated counterparties, and adjusts default risk charges under FRTB. Implementation begins January 1, 2028, with optional six-month delay for FRTB and CVA frameworks.",
+   "why_it_matters": "Credit risk practitioners must prepare for new CVA risk weight treatments for regulated counterparties and updated market risk capital approaches, with implementation deadlines from January 2028 onwards.",
+   "doc_status": "final_rule",
+   "topics": [
+    "counterparty-credit-risk",
+    "output-floor",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "The US Basel III finalization matters for data infrastructure and capital model mechanics, but as a European bank focused on IRB for corporate credit, the direct impact on my PD/LGD calibration and downturn estimation is limited—this primarily affects market risk and CVA frameworks in a US regulatory context."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "I monitor US Basel III developments for comparative regulatory intelligence, but this US-specific finalization has minimal direct impact on our Nordic corporate loan book capital treatment under CRR3 and ECB supervision."
+    }
+   }
+  },
+  {
+   "id": 3261,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
+   "title": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-17T09:00:00+00:00",
+   "first_seen_at": "2026-12-18T09:04:23+00:00",
+   "summary": "The EBA published an assessment of environmental and social (ES) factors' impact on credit risk, finding the strongest evidence in internal credit ratings and some effects on probabilities of default, but limited and inconsistent evidence on realised defaults. The report does not support introducing specific Pillar 1 capital requirements for ES factors at this stage, recommending instead that they be integrated through existing prudential supervision and risk management tools. The analysis fulfils the EBA's mandate under Article 501c(1) CRR and forms part of the Authority's efficiency initiative.",
+   "why_it_matters": "Credit risk practitioners should understand that ES factors will not trigger dedicated Pillar 1 requirements yet, but must still be integrated into internal models and credit assessments through Pillar 2 and supervisory expectations.",
+   "doc_status": "final_rule",
+   "topics": [
+    "irb-approach",
+    "credit-risk-mitigation",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "The EBA's formal conclusion that ES factors lack sufficient evidence for dedicated Pillar 1 capital requirements significantly impacts my model validation strategy; I must now ensure our PD/LGD frameworks document ES factor integration through Pillar 2 risk management channels rather than standalone capital adjustments, and prepare for supervisory scrutiny on whether our internal ratings adequately capture ES signals where credit risk evidence exists."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to integrate ES factors into our IRBA models and credit assessments now under Pillar 2, ensuring our rating systems and PD estimates reflect environmental and social risks, while monitoring for future Pillar 1 requirements as the evidence base matures."
+    }
+   }
+  },
   {
    "id": 3244,
    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
