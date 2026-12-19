@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:05:16+00:00",
+ "generated_at": "2026-12-19T08:51:38+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,34 @@
   }
  ],
  "items": [
+  {
+   "id": 3278,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
+   "title": "The EBA delivers simpler, smarter and more proportionate reporting requirements",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-18T09:25:21+00:00",
+   "first_seen_at": "2026-12-19T08:51:04+00:00",
+   "summary": "The EBA published final proposals to revise the Implementing Technical Standards (ITS) on supervisory reporting, delivering a 53% net reduction in reporting data points, lower reporting frequencies, and enhanced proportionality. The proposals integrate parallel data collections (stress testing, supervisory benchmarking) and harmonise reporting requirements across EU jurisdictions. First reporting under the revised framework is expected for 31 December 2027, with the European Commission expected to adopt the proposals in H1 2027.",
+   "why_it_matters": "Credit risk practitioners must align their supervisory reporting infrastructure and data governance to significantly reduced credit risk reporting templates and frequencies (55% reduction in stress testing, 65% reduction in benchmarking data), with implementation beginning 31 December 2027.",
+   "doc_status": "final_rule",
+   "topics": [
+    "reporting-disclosure",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "I need to monitor these reporting simplifications closely, but the actual PD/LGD model impact depends heavily on what stays in versus what gets cut—a 53% reduction could be beneficial for data management efficiency, or it could strip out granular credit risk dimensions we currently rely on for model calibration, validation, and downturn estimation; I'll flag this for detailed template review once the final ITS is published."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to immediately flag this for our reporting infrastructure roadmap—a 53% net reduction in data points and streamlined frequencies from 31 December 2027 is a material regulatory change that affects our credit risk reporting architecture, but we must also ensure we don't prematurely dismantle current collection capabilities that remain mandated until transition."
+    }
+   }
+  },
   {
    "id": 3277,
    "url": "https://blogs.pwc.de/de/regulatory/article/258499/final-eu-securitisation-text-published/",
