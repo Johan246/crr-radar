@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:00:02+00:00",
+ "generated_at": "2026-12-22T09:48:03+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,261 @@
   }
  ],
  "items": [
+  {
+   "id": 3285,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-streamlining-prior-permission-process-reducing-own-funds-and-eligible-liabilities-and",
+   "title": "The EBA consults on streamlining the prior permission process for reducing own funds and eligible liabilities and recommends further changes to simplify the regulatory framework",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-22T09:00:00+00:00",
+   "first_seen_at": "2026-12-22T09:46:30+00:00",
+   "summary": "The EBA launched a public consultation on amendments to streamline the prior permission process for reducing own funds and eligible liabilities, including shortened application timeframes and reduced information requirements. The EBA simultaneously published an Opinion recommending further CRR amendments to replace certain authorisation requirements with notifications and to move specific rules to technical standards. These proposals aim to reduce operational burden on institutions and authorities while simplifying the regulatory framework.",
+   "why_it_matters": "Credit risk practitioners and capital managers must understand the proposed streamlined procedures for own funds reductions and CET1 profit inclusion, as these changes will materially alter how institutions plan and execute capital management decisions.",
+   "doc_status": "consultation",
+   "topics": [
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "I see this as a capital and regulatory administration matter with no direct implications for my PD/LGD model development, calibration, validation, or downturn estimation work."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to monitor this EBA consultation closely as it will reshape our capital management processes for own funds reductions and eligible liabilities, directly affecting how we plan CET1 distribution and profit retention decisions within our corporate lending capital requirements framework."
+    }
+   }
+  },
+  {
+   "id": 3286,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-transitional-treatment-sovereign-exposures-issued-non-domestic",
+   "title": "The EBA publishes a no-action letter on the transitional treatment of sovereign exposures issued in non-domestic currencies",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-21T15:33:43+00:00",
+   "first_seen_at": "2026-12-22T09:46:37+00:00",
+   "summary": "The EBA issued a no-action letter on 31 December 2026 expiry of transitional treatment for euro-denominated sovereign exposures to non-euro Member States. The letter advises competent authorities not to take supervisory action on risk weights and large exposure limits under the CRR for such exposures during the gap before new dedicated provisions take effect. The EU co-legislators have provisionally agreed on a new treatment as part of the securitisation package, though legal implementation is not expected before 1 January 2027.",
+   "why_it_matters": "Credit risk practitioners must be aware that supervisory forbearance applies to non-euro Member State sovereign exposures denominated in euro from 1 January 2027 onwards until the new CRR rules enter force, affecting capital treatment and large exposure limits.",
+   "doc_status": "final_rule",
+   "topics": [
+    "large-exposures",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "This transitional treatment letter is primarily a capital and large exposure limits matter managed by Treasury and Compliance; it does not materially affect our PD/LGD model development, calibration, downturn estimation, or data requirements for IRB corporate exposures."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to immediately understand the capital treatment implications of this no-action letter for our Nordic sovereign exposures in non-domestic currencies, particularly as we transition from 1 January 2027, and confirm our internal compliance and large exposure monitoring processes accommodate this supervisory forbearance period."
+    }
+   }
+  },
+  {
+   "id": 3287,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eueea-banks-maintain-strong-profitability-lending-growth-continues-pace-and-capital-ratios-show-some",
+   "title": "EU/EEA banks maintain strong profitability as lending growth continues at pace and capital ratios show some decline",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-21T12:59:50+00:00",
+   "first_seen_at": "2026-12-22T09:46:44+00:00",
+   "summary": "The EBA's Q3 2026 Risk Dashboard reports that EU/EEA banks' CET1 ratios declined 25 basis points to 15.9%, driven primarily by a 1.1% increase in risk-weighted assets (RWAs) where credit risk accounted for most of the rise. NPL ratios remained stable at 1.8% overall, though SME NPLs rose to 4.5% and Stage 2 loans declined to 8.8%. Lending to households and non-financial corporations grew strongly at 1.2–1.3% quarter-on-quarter, while liquidity ratios remained above regulatory minima despite modest declines.",
+   "why_it_matters": "Credit risk practitioners need to monitor the RWA expansion (driven by credit risk) and rising SME NPL ratios as signals of potential tightening capital requirements and credit quality deterioration in specific segments under CRR frameworks.",
+   "doc_status": "commentary",
+   "topics": [
+    "standardised-approach",
+    "irb-approach",
+    "npl-provisioning"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "The EBA dashboard flags RWA expansion and SME NPL deterioration that warrant monitoring, but without granular model-level detail on PD/LGD drivers or segment-specific calibration implications, this remains a macro risk signal rather than a direct model action item for my team."
+    },
+    "regulatory": {
+     "relevance": "medium",
+     "verdict": "I monitor EBA Risk Dashboard data as a macro-prudential signal, but this Q3 2026 snapshot—while showing RWA expansion and SME stress—doesn't directly change our Nordic corporate capital treatment or supervisory expectations; I'll flag the credit risk RWA drift for our portfolio review but won't adjust policy until we see ECB/FSA guidance on CRR3 implementation or supervisory feedback specific to our exposures."
+    }
+   }
+  },
+  {
+   "id": 3288,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-implements-efficient-transparent-and-comparable-pillar-3-disclosure-framework-especially-sncis",
+   "title": "The EBA implements an efficient, transparent and comparable Pillar 3 disclosure framework, especially for SNCIs",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-21T12:45:35+00:00",
+   "first_seen_at": "2026-12-22T09:46:52+00:00",
+   "summary": "The EBA published methodology for centralised publication of Pillar 3 disclosures for small and non-complex institutions (SNCIs) on the EBA Pillar 3 data hub, plus revised ITS on ESG Pillar 3 requirements. The initiatives reduce operational burden on SNCIs and improve transparency and comparability of disclosures. The revised ESG ITS resubmitted following European Commission feedback extend implementation timelines and streamline datapoints.",
+   "why_it_matters": "Credit risk practitioners must track these Pillar 3 disclosure requirements and timelines, particularly changes to ESG-related data templates and when SNCIs transition to the centralised hub, as this affects how institutions report and access credit risk and capital information.",
+   "doc_status": "final_rule",
+   "topics": [
+    "reporting-disclosure",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "While Pillar 3 disclosure mechanics matter for bank operations, this initiative on SNCIs and centralised publication has no direct bearing on how I build, calibrate, or validate PD/LGD models, nor does it affect data inputs to credit risk models or supervisory model review scrutiny."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "I track this initiative but note it has limited impact on my Nordic corporate loan book—SNCIs are excluded from our exposure portfolio, and while centralised Pillar 3 publication improves market transparency, it does not directly affect capital treatment of our corporates or our own supervisory reporting obligations under CRR3."
+    }
+   }
+  },
+  {
+   "id": 3298,
+   "url": "https://blogs.pwc.de/de/regulatory/article/258563/eba-simplification-package-der-finale-report-liegt-vor-jetzt-beginnt-die-umsetzung/",
+   "title": "Regulatory Blog: EBA Simplification Package: Der finale Report liegt vor – jetzt beginnt die Umsetzung",
+   "source_key": "pwc-reg",
+   "source_name": "PwC Regulatory Blog",
+   "source_org": "PwC",
+   "author_type": "consumer",
+   "published_at": "2026-12-21T11:34:46+00:00",
+   "first_seen_at": "2026-12-22T09:47:49+00:00",
+   "summary": "The EBA published its final Simplification Package report (EBA/ITS/2026/04) on 18 December 2024, reducing reportable data points by up to 53% net. Implementation begins 31 December 2027 for most templates, with liquidity, asset encumbrance, ESG and supervisory benchmarking following from 31 December 2028. A new standalone stress-test module bundles recurring baseline data with annual reporting for most templates and extended 60-day submission deadlines replacing the previous 40-day requirement.",
+   "why_it_matters": "Credit risk practitioners must immediately begin systems redesign to meet the 2027 implementation date while sustaining current reporting, particularly updating NPL provisioning templates, securitisation data, and new stress-test module requirements that change data collection and submission timelines.",
+   "doc_status": "final_rule",
+   "topics": [
+    "reporting-disclosure",
+    "npl-provisioning",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to immediately flag this for our data infrastructure and model governance roadmap—the 53% reduction in reportable data points will fundamentally reshape our TRIM validation datasets, NPL and securitisation data pipelines, and stress-testing frameworks, all of which feed our PD/LGD calibration and downturn estimation workflows; the Dec 2027/2028 implementation windows leave just 24 months to redesign data collection architecture while maintaining dual reporting, and the new stress-test module bundling will require us to rethink how we source and segregate baseline versus stressed-scenario inputs for model development."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I must immediately flag this to our credit risk and regulatory reporting teams, as EBA/ITS/2026/04 materially reshapes our COREP templates and submission infrastructure—the 53% reduction in data points and 2027 go-live timeline demand urgent legacy system assessment and NPL/securitisation reporting redesign, while the extended 60-day submission windows provide some operational relief but require parallel-run capability by 2027."
+    }
+   }
+  },
+  {
+   "id": 3290,
+   "url": "https://www.bankingsupervision.europa.eu//press/pr/date/2026/html/ssm.pr261221~7e49db3370.en.html",
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "source_key": "ecb-ssm",
+   "source_name": "ECB Banking Supervision (SSM)",
+   "source_org": "ECB/SSM",
+   "author_type": "regulatory",
+   "published_at": "2026-12-21T11:00:00+00:00",
+   "first_seen_at": "2026-12-22T09:47:00+00:00",
+   "summary": "The Eurosystem published a position paper proposing concrete reforms to the EU prudential framework, including merging the countercyclical capital buffer (CCyB) and systemic risk buffer (SyRB) into a single releasable buffer with mandatory early activation and common methodologies. The paper also proposes simplifying the leverage ratio capital stack by revising Pillar 2 leverage ratio add-ons and strengthening coordination between microprudential, macroprudential, and resolution authorities to ensure holistic assessment of capital requirements across the banking union.",
+   "why_it_matters": "Credit risk practitioners must anticipate significant changes to capital buffer architecture, leverage ratio requirements, and cross-authority coordination mechanisms that will reshape how capital requirements are set and calibrated under the upcoming EU prudential framework reform.",
+   "doc_status": "commentary",
+   "topics": [
+    "output-floor",
+    "large-exposures",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to closely monitor how proposed CCyB/SyRB merger and leverage ratio reforms will impact our IRB capital stack calibration, internal add-on methodologies, and especially how downturn scenarios embed macroprudential buffers—this directly affects our Pillar 2 requirements and TRIM validation under the new framework."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to closely monitor this Eurosystem proposal as it directly signals ECB thinking on CRR3 buffer architecture—merging CCyB and SyRB would materially alter our capital planning, IRRBB disclosure templates, and stress testing framework, while the leverage ratio Pillar 2 changes could increase binding constraints on our Nordic corporate portfolio."
+    }
+   }
+  },
+  {
+   "id": 3292,
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "source_key": "ecb",
+   "source_name": "European Central Bank",
+   "source_org": "ECB",
+   "author_type": "regulatory",
+   "published_at": "2026-12-21T11:00:00+00:00",
+   "first_seen_at": "2026-12-22T09:47:15+00:00",
+   "summary": "The ECB published an updated macroprudential policy strategy for the banking sector emphasizing early and gradual build-up of releasable capital buffers to enhance banking sector resilience and enable prompt countercyclical policy responses. The strategy promotes consistent application of capital-based macroprudential tools across the banking union and enhances coordination between macroprudential policy and banking supervision, while acknowledging complementary borrower-based measures implemented by national authorities.",
+   "why_it_matters": "Credit risk practitioners must align capital planning and buffer management strategies with the ECB's expectation of early, gradual capital accumulation and understand how macroprudential releases may affect capital requirements and systemic risk assessments across the banking union.",
+   "doc_status": "final_rule",
+   "topics": [
+    "output-floor",
+    "large-exposures"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "medium",
+     "verdict": "The ECB's macroprudential buffer strategy is relevant to my capital framework understanding and stress testing scenarios, but it doesn't directly impact PD/LGD model development, calibration, or data requirements—the core of IRB modelling—unless this triggers material changes to downturn assumptions or regulatory add-ons that feed into our margin of conservatism assessments."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to integrate this macroprudential strategy into our capital planning and buffer management frameworks, particularly understanding ECB expectations for early capital accumulation and how countercyclical buffer releases will affect our corporate loan portfolio's capital treatment and our own capital position management."
+    }
+   }
+  },
+  {
+   "id": 3293,
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "source_key": "ecb",
+   "source_name": "European Central Bank",
+   "source_org": "ECB",
+   "author_type": "regulatory",
+   "published_at": "2026-12-21T11:00:00+00:00",
+   "first_seen_at": "2026-12-22T09:47:22+00:00",
+   "summary": "The Eurosystem published a position paper proposing concrete reforms to the EU prudential framework, including merging the countercyclical buffer (CCyB) and systemic risk buffer (SyRB) into a single releasable buffer with mandatory early activation and common methodologies. The proposals also address simplification of leverage ratio capital requirements (P2G and P2R add-ons) and strengthen coordination between microprudential, macroprudential, and resolution authorities to achieve a holistic view of capital requirements across the banking union.",
+   "why_it_matters": "Credit risk practitioners must track these ECB proposals as they signal material changes to capital buffer frameworks, leverage ratio calibrations, and coordination mechanisms that will shape the upcoming CRR3 legislative negotiations and affect how capital requirements are set and applied across EU banks.",
+   "doc_status": "commentary",
+   "topics": [
+    "output-floor",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to monitor this closely: proposals to merge CCyB/SyRB and reform P2G/P2R leverage ratio add-ons directly impact our capital framework assumptions, downturn buffer calibration methodologies, and how we validate our models against binding minimum requirements under future CRR3 rules."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to monitor this Eurosystem position paper closely as it directly shapes the CRR3 negotiating mandate and will materially affect how we calculate and manage capital buffers for our Nordic corporate exposures, particularly around CCyB/SyRB interaction and leverage ratio treatment."
+    }
+   }
+  },
+  {
+   "id": 3291,
+   "url": "https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr261221~7e49db3370.en.html",
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "source_key": "ecb-ssm-archive",
+   "source_name": "ECB Banking Supervision (SSM)",
+   "source_org": "ECB/SSM",
+   "author_type": "regulatory",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "first_seen_at": "2026-12-22T09:47:08+00:00",
+   "summary": "The Eurosystem published a position paper proposing reforms to the EU prudential framework, including merger of the countercyclical capital buffer (CCyB) and systemic risk buffer (SyRB) into a single releasable buffer with mandatory early activation and common methodologies. The paper also proposes simplification of the leverage ratio capital stack and strengthened coordination between microprudential, macroprudential, and resolution authorities to improve consistency and reduce unnecessary complexity while maintaining banking sector resilience.",
+   "why_it_matters": "Credit risk practitioners must track these proposals as they would materially reshape capital requirement setting, buffer coordination, and leverage ratio frameworks across the EU banking union, affecting regulatory capital models and compliance strategies.",
+   "doc_status": "proposed_change",
+   "topics": [
+    "output-floor",
+    "crr3-implementation",
+    "reporting-disclosure"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to monitor this closely: CCyB and SyRB merger would directly impact how we calibrate downturn and conservatism assumptions in our corporate PD/LGD models, leverage ratio changes could affect capital allocation drivers in model deployment, and mandatory early activation protocols will reshape the regulatory validation requirements we face in supervisory reviews."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to closely monitor this Eurosystem proposal as the CCyB/SyRB merger and mandatory early activation would directly impact our capital adequacy planning for Nordic corporates, potentially increasing or reshuffling buffers we hold, while leverage ratio simplification could significantly affect our capital model calibration and CRR3 implementation roadmap."
+    }
+   }
+  },
   {
    "id": 3278,
    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
