@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:48:03+00:00",
+ "generated_at": "2026-12-23T09:29:30+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,34 @@
   }
  ],
  "items": [
+  {
+   "id": 3301,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-amended-guidelines-limits-exposures-shadow-banking-entities",
+   "title": "The EBA publishes amended Guidelines on limits on exposures to shadow banking entities",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-22T13:00:00+00:00",
+   "first_seen_at": "2026-12-23T09:29:00+00:00",
+   "summary": "The EBA published final amended Guidelines on limits on exposures to shadow banking entities, aligning them with CRR3 and the revised large exposures framework. The 0.25% materiality threshold is maintained but now expressed as a percentage of Tier 1 capital rather than eligible capital. The Guidelines apply from 1 April 2027 and clarify classification of shadow banking entities and exposure value calculations under the large exposures framework.",
+   "why_it_matters": "Institutions must update their shadow banking exposure limits and calculations to use Tier 1 capital as the denominator from April 2027, affecting how they measure and manage large exposures to non-regulated financial entities.",
+   "doc_status": "final_rule",
+   "topics": [
+    "large-exposures",
+    "crr3-implementation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "This is a large exposures / capital adequacy governance item with no direct bearing on PD, LGD, or IRB model development, calibration, validation, or downturn estimation."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I must implement these amended Guidelines into our large exposures framework for shadow banking entity classification and monitoring, particularly ensuring our systems pivot from eligible capital to Tier 1 capital as the denominator for the 0.25% materiality threshold ahead of the 1 April 2027 application date."
+    }
+   }
+  },
   {
    "id": 3285,
    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-streamlining-prior-permission-process-reducing-own-funds-and-eligible-liabilities-and",
