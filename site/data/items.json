@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:29:30+00:00",
+ "generated_at": "2026-12-24T09:46:42+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,35 @@
   }
  ],
  "items": [
+  {
+   "id": 3306,
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk",
+   "title": "The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk sensitivity while preserving prudential soundness",
+   "source_key": "eba",
+   "source_name": "European Banking Authority",
+   "source_org": "EBA",
+   "author_type": "regulatory",
+   "published_at": "2026-12-23T09:00:00+00:00",
+   "first_seen_at": "2026-12-24T09:46:06+00:00",
+   "summary": "The EBA published five reports proposing targeted simplifications to the EU credit risk framework covering specialised lending, securities financing transactions (SFTs), and leasing exposures. The proposals aim to reduce complexity and enhance risk sensitivity while maintaining prudential soundness and alignment with international standards, including lower LGD floors for project finance, clearer slotting approach criteria, targeted SFT improvements, and easier collateral recognition for leased assets under the IRB framework. These recommendations will inform the European Commission's banking package expected in Q1 2027.",
+   "why_it_matters": "Credit risk practitioners must prepare for potential legislative changes to IRB and standardised approach rules affecting capital calculations for specialised lending, repos, and lease collateral, with implementation likely from Q2 2027 onwards.",
+   "doc_status": "proposed_change",
+   "topics": [
+    "irb-approach",
+    "standardised-approach",
+    "credit-risk-mitigation"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "high",
+     "verdict": "I need to closely monitor these EBA proposals as they directly affect our IRB framework design—specifically LGD floors for project finance, slotting criteria calibration, and collateral treatment will reshape our model architecture and require potential recalibration and supervisory alignment work ahead of Q2 2027 implementation."
+    },
+    "regulatory": {
+     "relevance": "high",
+     "verdict": "I need to closely monitor these EBA simplification proposals as they directly impact our IRB framework approval conditions and capital calculations for the corporate specialised lending exposures in our Nordic portfolio, with material implications for CRR3 implementation timelines and our internal model governance when the Commission's banking package lands in Q1 2027."
+    }
+   }
+  },
   {
    "id": 3301,
    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-amended-guidelines-limits-exposures-shadow-banking-entities",
