@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:45:42+00:00",
+ "generated_at": "2026-12-29T10:22:07+00:00",
  "topics": {
   "irb-approach": "IRB approach",
   "standardised-approach": "Standardised approach",
@@ -398,6 +398,33 @@
   }
  ],
  "items": [
+  {
+   "id": 3318,
+   "url": "https://www.risk.net/risk-quantum/7965434/tier-1-capital-ratios-at-singapore-banks-fall-sharply",
+   "title": "Tier 1 capital ratios at Singapore banks fall sharply",
+   "source_key": "risknet",
+   "source_name": "Risk.net",
+   "source_org": "Risk.net",
+   "author_type": "consumer",
+   "published_at": "2026-12-29T01:10:00+00:00",
+   "first_seen_at": "2026-12-29T10:21:50+00:00",
+   "summary": "Tier 1 capital ratios at major Singapore banks (DBS and UOB) have declined sharply, with DBS reporting a 70 basis point quarterly drop and UOB an 80 basis point decline, driven primarily by expansion in risk-weighted assets. This reflects changing capital adequacy dynamics in the Singapore banking sector.",
+   "why_it_matters": "Capital ratio movements at systemically important banks signal shifts in credit risk exposure or asset composition that may trigger supervisory attention and affect regulatory benchmarks for minimum capital requirements.",
+   "doc_status": "commentary",
+   "topics": [
+    "reporting-disclosure"
+   ],
+   "reviews": {
+    "quant": {
+     "relevance": "low",
+     "verdict": "While capital ratio movements are important for supervisory oversight and risk management, this item has no direct bearing on PD/LGD model development, calibration, validation, or data requirements—it describes a capital adequacy symptom rather than a modeling input or methodology issue."
+    },
+    "regulatory": {
+     "relevance": "low",
+     "verdict": "While capital ratio movements are professionally relevant, this Singapore-focused article has no bearing on my Nordic corporate loan book, CRR3 implementation, or ECB/Nordic FSA supervisory expectations."
+    }
+   }
+  },
   {
    "id": 3306,
    "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk",
